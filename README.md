@@ -41,3 +41,9 @@ $db   =  // your database name, e.g., "earthhero"
 2. Open your browser and go to:
 http://localhost/earth-hero
 3. You can now log in or create an account to test the application.
+
+
+##Live Demo:
+https://earthhero.byethost8.com/?i=1
+
+A modern redesign of the EarthHero eco-friendly e-commerce platform with a frontend and backend system 
